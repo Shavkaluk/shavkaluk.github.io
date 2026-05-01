@@ -1,0 +1,224 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: linear-gradient(to top, #00162e, #011434, #0a1038, #180a3a, #250039);
+    font-family: 'Segoe UI', Roboto, system-ui, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.business-card {
+    background: #ffffff;
+    max-width: 420px;
+    width: 100%;
+    border-radius: 28px;
+    padding: 35px 30px;
+    box-shadow: 0 25px 35px -8px rgba(0, 0, 0, 0.4);
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.profile-pic {
+    width: 200px;
+    height: 200px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 5px solid #9780C0;
+    box-shadow: 0 9px 20px rgba(108, 92, 231, 0.3);
+}
+
+.profile-pic img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.full-name {
+    font-size: 34px;
+    font-weight: 700;
+    color: #1e1e2f;
+    margin-bottom: 25px;
+    letter-spacing: -0.5px;
+}
+
+.location {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    color: #6c5ce7;
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 28px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.location i {
+    font-size: 18px;
+    color: #e17055;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.glass-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    width: 56px;
+    height: 56px;
+    border-radius: 18px;
+    
+    text-decoration: none;
+    
+    background: rgba(255, 255, 255, 0.7);
+    
+    backdrop-filter: blur(10px) saturate(180%);
+    
+    border: 0px solid rgba(255, 255, 255, 0.8);
+    
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    
+    color: #2F4F4F;
+    
+    font-size: 26px;
+    
+    transition: all 0.3s cubic-bezier(0.4, 0.46, 0.45, 0.94);
+}
+
+.glass-btn.tg {
+    background: rgba(34, 158, 217, 0.6);
+    border-color: rgba(34, 158, 217, 0.3);
+    color: #ffffff;
+}
+
+.glass-btn.email {
+    background: rgba(234, 67, 53, 0.6);
+    border-color: rgba(234, 67, 53, 0.3);
+    color: #ffffff;
+}
+
+.glass-btn.vk {
+    background: rgba(0, 119, 255, 0.6); 
+    border-color: rgba(0, 119, 255, 0.3);
+    color: #ffffff;
+}
+
+.glass-btn:hover {
+    backdrop-filter: blur(15px) saturate(200%);
+    
+    background: rgba(255, 255, 255, 0.4);
+    
+    border-color: rgba(255, 255, 255, 0.9);
+    
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.2);
+    
+    transform: scale(1.05) translateY(-3px);
+    
+    color: #ffffff;
+}
+
+.glass-btn.tg:hover {
+    background: #229ED9;
+    border-color: #ffffff;
+    color: white;
+}
+
+.glass-btn.email:hover {
+    background: #EA4335;
+    border-color: #ffffff;
+    color: white;
+}
+
+.glass-btn.vk:hover {
+    background: #0077FF;
+    border-color: #ffffff;
+    color: white;
+}
+
+.about {
+    text-align: left;
+    background: #f8fafc;
+    padding: 22px 20px;
+    border-radius: 20px;
+    margin-top: 5px;
+}
+
+.about h3 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 18px;
+    font-weight: 700;
+    color: #1e1e2f;
+    margin-bottom: 12px;
+}
+
+.about h3 i {
+    color: #6c5ce7;
+    font-size: 20px;
+}
+
+.about p {
+    color: #334155;
+    line-height: 1.6;
+    font-size: 15px;
+}
+
+@media (max-width: 480px) {
+    .business-card {
+        padding: 25px 20px;
+    }
+    
+    .full-name {
+        font-size: 24px;
+    }
+    
+    .profile-pic {
+        width: 120px;
+        height: 120px;
+    }
+    
+    .glass-btn {
+        width: 50px;
+        height: 50px;
+        border-radius: 16px;
+        font-size: 22px;
+    }
+    
+    .social-links {
+        gap: 15px;
+    }
+}
+.about strong {
+    color: #4f46e5;
+    font-weight: 700;
+}
+
+.about {
+    display: inline-block;
+    background: rgba(79, 70, 229, 0.01);
+    backdrop-filter: blur(6px);
+    padding: 1px 10px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #4f46e5;
+    border: 0.5px solid rgba(79, 70, 229, 0.01);
+    margin-left: 6px;
+}
